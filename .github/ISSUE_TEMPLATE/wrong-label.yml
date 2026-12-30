@@ -1,0 +1,30 @@
+name: Wrong label
+description: A question in data/questions.csv has the wrong topic
+labels: ["label"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: The question
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Which topic should it have?
+      options:
+        - sponsorship
+        - work_authorization
+        - citizenship_or_export_control
+        - ai_policy
+        - none
+        - It needs a topic that does not exist yet
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: One sentence is enough. What would go wrong if a tool trusted the current label?
+    validations:
+      required: true

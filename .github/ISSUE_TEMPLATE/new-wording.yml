@@ -1,0 +1,41 @@
+name: New wording
+description: A question from a real application form that is not in the list yet
+labels: ["new wording"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: The question, word for word
+      description: Only the blank form. Please don't paste your own answers.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Answer options, one per line
+      description: Leave empty if it is a text field.
+  - type: input
+    id: link
+    attributes:
+      label: Public link to the job
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What do you think it asks about?
+      options:
+        - Not sure
+        - sponsorship
+        - work_authorization
+        - citizenship_or_export_control
+        - ai_policy
+        - something else
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything that makes it tricky?
+      description: For example, it depends on an earlier question, or "yes" means the opposite of what you would expect.
