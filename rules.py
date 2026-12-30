@@ -16,7 +16,8 @@ _TOPICS = [
         r"|\b(?:require|need)\b.{0,60}\b(?:work permit|(?:work|employment) (?:visa|authori[sz]ation))\b", _I | re.S)),
     ("work_authorization", re.compile(
         r"\bauthori[sz]ed to work\b|\bwork authori[sz](?:ed|ation)\b|\b(?:legally )?(?:eligible|permitted|entitled|allowed) to work\b"
-        r"|\bright to work\b|\blegal(?:ly)? (?:right|able) to work\b|\bwork permit\b", _I)),
+        r"|\bright to work\b|\blegal(?:ly)? (?:right|able) to work\b|\bwork permit\b"
+        r"|\b(?:visa(?:\s*/\s*permit)?|permit) to work\b", _I)),
     ("citizenship_or_export_control", re.compile(
         r"\bcitizen(?:ship)?\b|\bpermanent resident\b|\bnationality\b|\bexport[- ]controls?\b|\bU\.?S\.? person\b", _I)),
     ("ai_policy", re.compile(
