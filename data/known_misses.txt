@@ -2,8 +2,6 @@ After the OPT, are you eligible for a 24-month OPT extension or are currently in
 Are you authorized to lawfully work in the country where this role is located?
 Are you classified by the Singaporean Government as a:
 Are you located in one of the following countries or regions: Belarus, Cuba, Iran, North Korea (DPRK), Syria, or Russia, including the Ukrainian territories annexed by Russia (The Crimea region of Ukraine, The Donetsk People's Republic (DNR), The Luhansk People's Republic (LNR), Kherson or Zaporizhzhia)
-Aurez-vous besoin, maintenant ou à l’avenir, du parrainage d’une entreprise pour conserver ou prolonger votre autorisation de travail dans le pays où se situe le poste ?
-Autorisation de travail
 Do you have an EU passport or valid visa/permit to work in Poland?
 How we interview: Our hiring process prioritizes authenticity and fairness, and we ask all candidates to adhere to a few key expectations. Acceptable use of AI may differ depending on the role, so we encourage you to confirm with your recruiter what is or isn’t permitted during the process. Recording any part of the interview without consent is prohibited. However, if you need recording as an accommodation, please notify your recruiter before your scheduled interview. During virtual interviews, keep your video on to foster meaningful engagement; if you require accommodations, please inform our team in advance. Lastly, maintain confidentiality by refraining from sharing any proprietary or trade secret information from previous employers or other sources throughout the interview process.
 If so, are you eligible or currently in a period of Optional Practical Training (OPT)?
@@ -13,4 +11,3 @@ Is your most recent legal permanent residency in one of the following countries:
 Please select one of the following:
 Please select the one that applies to you:
 Will you now or in the future require N26 to commence an immigration case in order to employ you?
-Êtes-vous légalement autorisé à travailler dans le pays où se situe le poste ?
