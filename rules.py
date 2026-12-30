@@ -1,7 +1,7 @@
 """The baseline: what is this application question about? Four regular expressions, checked in order.
 
-Change `topic()` any way you like, as long as score.py still runs. It receives the answer
-options too. The current rules ignore them, and that is one of the reasons they miss things.
+Change `topic()` any way you like, as long as score.py still runs. Answer options can
+identify a status question when its text does not match a topic.
 """
 import re
 
@@ -25,6 +25,14 @@ _TOPICS = [
 ]
 
 
+_STATUS_OPTION = re.compile(r"\b(?:citizen(?:ship)?|permanent residen(?:t|cy)|passport holders?)\b", _I)
+
+
 def topic(text: str, options: list[str]) -> str:
-    """Return one topic name, or "none"."""
-    return next((name for name, rx in _TOPICS if rx.search(text)), "none")
+    """Classify the question text first, then check options for status choices."""
+    for name, rx in _TOPICS:
+        if rx.search(text):
+            return name
+    if sum(bool(_STATUS_OPTION.search(option)) for option in options) >= 2:
+        return "citizenship_or_export_control"
+    return "none"
