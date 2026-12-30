@@ -17,7 +17,7 @@ _TOPICS = [
         r"|\bparrainage\b.{0,100}\b(?:autorisation de travail|travailler)\b", _I | re.S)),
     ("work_authorization", re.compile(
         r"\b(?:autorisation de travail|autorisée?s? à travailler)\b|"
-        r"\bauthori[sz]ed to work\b|\bwork authori[sz](?:ed|ation)\b|\b(?:legally )?(?:eligible|permitted|entitled|allowed) to work\b"
+        r"\bauthori[sz]ed to (?:(?:lawfully|legally) )?work\b|\bwork authori[sz](?:ed|ation)\b|\b(?:legally )?(?:eligible|permitted|entitled|allowed) to work\b"
         r"|\bright to work\b|\blegal(?:ly)? (?:right|able) to work\b|\bwork permit\b"
         # Optional Practical Training. "OPT" only in capitals, so "opt-in" stays out.
         r"|\boptional practical training\b|(?-i:\bOPT\b)", _I)),
