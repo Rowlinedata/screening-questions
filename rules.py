@@ -25,7 +25,9 @@ _TOPICS = [
         r"\bcitizen(?:ship)?\b|\bpermanent resident\b|\bnationality\b|\bexport[- ]controls?\b|\bU\.?S\.? person\b", _I)),
     ("ai_policy", re.compile(
         r"(?:\bAI\b|\b[Aa]rtificial [Ii]ntelligence\b).{0,60}\b(?:[Pp]olicy|[Aa]ttestation|[Gg]uidelines|[Cc]onsent)\b"
-        r"|\b(?:[Pp]olicy|[Cc]onsent|[Aa]cknowledge|[Uu]nderstand that|[Cc]onfirm)\b.{0,160}(?:\bAI\b|\b[Aa]rtificial [Ii]ntelligence\b)", re.S)),
+        r"|\b(?:[Pp]olicy|[Cc]onsent|[Aa]cknowledge|[Uu]nderstand that|[Cc]onfirm)\b.{0,160}(?:\bAI\b|\b[Aa]rtificial [Ii]ntelligence\b)"
+        r"|(?i:\binterview recording\b.{0,40}\bAI note[- ]?taker\b.{0,40}\bnotice\b)"
+        r"|(?i:\b(?:interview|hiring)\b.{0,240}\bacceptable use of (?:AI|artificial intelligence)\b)", re.S)),
 ]
 
 
