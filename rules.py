@@ -1,0 +1,30 @@
+"""The baseline: what is this application question about? Four regular expressions, checked in order.
+
+Change `topic()` any way you like, as long as score.py still runs. It receives the answer
+options too. The current rules ignore them, and that is one of the reasons they miss things.
+"""
+import re
+
+_I = re.IGNORECASE
+_WORK = r"(?:work|employment|visa|immigration)"
+
+# Order matters. Many sponsorship questions also say "authorization",
+# and the honest answer is often the opposite one.
+_TOPICS = [
+    ("sponsorship", re.compile(
+        rf"\b{_WORK}\b.{{0,80}}\bsponsor|\bsponsor.{{0,120}}\b(?:{_WORK}|authori[sz]ation|permit)\b|\brequire\b.{{0,60}}\bsponsorship\b"
+        r"|\b(?:require|need)\b.{0,60}\b(?:work permit|(?:work|employment) (?:visa|authori[sz]ation))\b", _I | re.S)),
+    ("work_authorization", re.compile(
+        r"\bauthori[sz]ed to work\b|\bwork authori[sz](?:ed|ation)\b|\b(?:legally )?(?:eligible|permitted|entitled|allowed) to work\b"
+        r"|\bright to work\b|\blegal(?:ly)? (?:right|able) to work\b|\bwork permit\b", _I)),
+    ("citizenship_or_export_control", re.compile(
+        r"\bcitizen(?:ship)?\b|\bpermanent resident\b|\bnationality\b|\bexport[- ]controls?\b|\bU\.?S\.? person\b", _I)),
+    ("ai_policy", re.compile(
+        r"(?:\bAI\b|\b[Aa]rtificial [Ii]ntelligence\b).{0,60}\b(?:[Pp]olicy|[Aa]ttestation|[Gg]uidelines|[Cc]onsent)\b"
+        r"|\b(?:[Pp]olicy|[Cc]onsent|[Aa]cknowledge|[Uu]nderstand that|[Cc]onfirm)\b.{0,160}(?:\bAI\b|\b[Aa]rtificial [Ii]ntelligence\b)", re.S)),
+]
+
+
+def topic(text: str, options: list[str]) -> str:
+    """Return one topic name, or "none"."""
+    return next((name for name, rx in _TOPICS if rx.search(text)), "none")
