@@ -13,6 +13,7 @@ _WORK = r"(?:work|employment|visa|immigration)"
 _TOPICS = [
     ("sponsorship", re.compile(
         rf"\b{_WORK}\b.{{0,80}}\bsponsor|\bsponsor.{{0,120}}\b(?:{_WORK}|authori[sz]ation|permit)\b|\brequire\b.{{0,60}}\bsponsorship\b"
+        r"|\b(?:require|need)\b[^?!.\r\n]{0,60}\bto (?:commence|start|open) an immigration case\b[^?!.\r\n]{0,40}\bto employ you\b"
         r"|\b(?:require|need)\b.{0,60}\b(?:work permit|(?:work|employment) (?:visa|authori[sz]ation))\b"
         r"|\bparrainage\b.{0,100}\b(?:autorisation de travail|travailler)\b", _I | re.S)),
     ("work_authorization", re.compile(
