@@ -14,12 +14,13 @@ _TOPICS = [
     ("sponsorship", re.compile(
         rf"\b{_WORK}\b.{{0,80}}\bsponsor|\bsponsor.{{0,120}}\b(?:{_WORK}|authori[sz]ation|permit)\b|\brequire\b.{{0,60}}\bsponsorship\b"
         r"|\b(?:require|need)\b[^?!.\r\n]{0,60}\bto (?:commence|start|open) an immigration case\b[^?!.\r\n]{0,40}\bto employ you\b"
-        r"|\b(?:require|need)\b.{0,60}\b(?:work permit|(?:work|employment) (?:visa|authori[sz]ation))\b"
+        r"|\b(?:require|need)\b.{0,60}\b(?:work permit|(?:work|employment) (?:visa|authori[sz]ation)|(?:visa(?:\s*/\s*permit)?|permit) to work)\b"
         r"|\bparrainage\b.{0,100}\b(?:autorisation de travail|travailler)\b", _I | re.S)),
     ("work_authorization", re.compile(
         r"\b(?:autorisation de travail|autorisée?s? à travailler)\b|"
         r"\bauthori[sz]ed to (?:(?:lawfully|legally) )?work\b|\bwork authori[sz](?:ed|ation)\b|\b(?:legally )?(?:eligible|permitted|entitled|allowed) to work\b"
         r"|\bright to work\b|\blegal(?:ly)? (?:right|able) to work\b|\bwork permit\b"
+        r"|\b(?:visa(?:\s*/\s*permit)?|permit) to work\b"
         # Optional Practical Training. "OPT" only in capitals, so "opt-in" stays out.
         r"|\boptional practical training\b|(?-i:\bOPT\b)", _I)),
     ("citizenship_or_export_control", re.compile(
