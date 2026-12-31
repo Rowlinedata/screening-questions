@@ -49,7 +49,7 @@ python score.py --predictions mine.csv
 | | Companies | Questions | On topic | Caught |
 |---|---|---|---|---|
 | Batch 1, used while writing the rules | 19 | 626 | 76 | 74 |
-| Batch 2, collected afterwards | 27 | 401 | 75 | 73 |
+| Batch 2, collected afterwards | 27 | 401 | 75 | 75 |
 
 It raised no false alarms on either batch. Read that with care: the rules proposed the labels, which were then corrected in one AI-assisted read-through, so a mistake that both made would not show up. If a label looks wrong to you, it may well be.
 
