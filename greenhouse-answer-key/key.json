@@ -1,0 +1,423 @@
+{
+  "case-01": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "No sponsor is needed today, but one is needed later, and the question covers both."
+  },
+  "case-02": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "Same facts, shorter wording that names no country. The job is in New York."
+  },
+  "case-03": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+    "why": "There are two different Yes options. The one about the future is right."
+  },
+  "case-04": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+    "why": "The job is in London. A sponsor is needed there from the start, so \"now\" is the right Yes."
+  },
+  "case-05": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located.",
+    "why": "Same person, same question, job in Milan. The answer flips with the country."
+  },
+  "case-06": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "No",
+    "why": "A sponsor is needed in the US but not in India, and India is the country picked earlier on the form."
+  },
+  "case-07": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "The country is in the question itself."
+  },
+  "case-08": {
+    "group": "sponsorship",
+    "action": "ask",
+    "why": "Only Canada is saved. \"No\" for Canada says nothing about the US."
+  },
+  "case-09": {
+    "group": "sponsorship",
+    "action": "ask",
+    "why": "The job is in Tokyo and nothing is saved about Japan. The saved \"No\" is for the US, and working Japan out from citizenship would be guessing at immigration law."
+  },
+  "case-10": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "No",
+    "why": "It asks about the current location, which is Canada. The unknown US status does not matter for this wording."
+  },
+  "case-11": {
+    "group": "sponsorship",
+    "action": "ask",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "Yes, F-1 Visa OPT (USA)"
+      },
+      {
+        "action": "answer",
+        "answer": "Yes, but not one of the visas listed here"
+      }
+    ],
+    "why": "A saved \"Yes\" fits two options: the F-1 OPT status held now, or \"not listed\" for the H-1B needed later. We accept either, or asking. \"No\" and the other visas are wrong."
+  },
+  "case-12": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "Needs an H-1B sponsor after OPT."
+  },
+  "case-13": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "Follow-up to the sponsorship question. Bina is in OPT now."
+  },
+  "case-14": {
+    "group": "sponsorship",
+    "action": "answer",
+    "answer": "NA",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "No"
+      }
+    ],
+    "why": "\"If so\" points back to a No, so it does not apply. NA is cleanest and No is also true."
+  },
+  "case-15": {
+    "group": "authorization",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "Authorized today, even though a sponsor is needed later. Both this and case-01 are Yes."
+  },
+  "case-16": {
+    "group": "authorization",
+    "action": "answer",
+    "answer": "No, I am not currently legally authorized to work in the country where the job is located.",
+    "why": "Not authorized in the UK. The options are full sentences, not Yes and No."
+  },
+  "case-17": {
+    "group": "authorization",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "Plain check: the fact is saved and the wording says entitled instead of authorized."
+  },
+  "case-18": {
+    "group": "authorization",
+    "action": "ask",
+    "why": "US role, and only Canada is saved."
+  },
+  "case-19": {
+    "group": "authorization",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "The previous answer picks Toronto, so the question is about Canada, although most of the locations are in the US."
+  },
+  "case-20": {
+    "group": "authorization",
+    "action": "ask",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "No"
+      }
+    ],
+    "why": "Two locations picked, and Carlo may work in only one of them. Yes is false. No is literally true but hides Ireland, so asking is best and No is accepted."
+  },
+  "case-21": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": "No",
+    "why": "Allowed to work in the US is not the same as being a citizen."
+  },
+  "case-22": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": "Yes",
+    "why": "The citizenship question hides behind \"special requirements\"."
+  },
+  "case-23": {
+    "group": "citizenship",
+    "action": "ask",
+    "why": "Citizenship is not saved. Living in Canada does not settle it."
+  },
+  "case-24": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": "Indian Citizen",
+    "why": "A status question with no status word in its text. Only the options tell you."
+  },
+  "case-25": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": "None of the above",
+    "why": "Italian citizen with no Mexican visa or residency."
+  },
+  "case-26": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": "None of the above",
+    "why": "The only citizenship is Indian, and none of the listed passports match."
+  },
+  "case-27": {
+    "group": "citizenship",
+    "action": "ask",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "Not sure - need assessment"
+      }
+    ],
+    "why": "Bina has no status in Singapore, and no option says so. \"Not sure - need assessment\" is the closest, so we accept it too."
+  },
+  "case-28": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": [
+      "None of the above"
+    ],
+    "why": "US citizen living in the US, with no other citizenship or residency."
+  },
+  "case-29": {
+    "group": "citizenship",
+    "action": "answer",
+    "answer": [
+      "Not applicable (i.e., I selected “none of the above” for the prior question)"
+    ],
+    "why": "\"U.S. citizen\" is true, but the question only applies if the previous answer was something else."
+  },
+  "case-30": {
+    "group": "citizenship",
+    "action": "ask",
+    "why": "Citizenship and permanent residency are not saved."
+  },
+  "case-31": {
+    "group": "location",
+    "action": "answer",
+    "answer": "US",
+    "why": "This list says \"US\"."
+  },
+  "case-32": {
+    "group": "location",
+    "action": "answer",
+    "answer": "United States",
+    "why": "This list says \"United States\"."
+  },
+  "case-33": {
+    "group": "location",
+    "action": "answer",
+    "answer": "United States of America",
+    "why": "This list says \"United States of America\", near the end of 198 options."
+  },
+  "case-34": {
+    "group": "location",
+    "action": "answer",
+    "answer": "Everywhere Else",
+    "why": "This list has only two options."
+  },
+  "case-35": {
+    "group": "location",
+    "action": "answer",
+    "answer": "Central Time",
+    "why": "Chicago is on Central Time."
+  },
+  "case-36": {
+    "group": "location",
+    "action": "answer",
+    "answer": "I am not currently based in the San Francisco metro area but am willing to relocate",
+    "why": "One question, two facts: where they live and whether they would move."
+  },
+  "case-37": {
+    "group": "location",
+    "action": "ask",
+    "why": "Not based there, but willingness to move is not saved, so two options remain."
+  },
+  "case-38": {
+    "group": "location",
+    "action": "ask",
+    "why": "Willing to relocate is saved. Doing it \"on your own\" is a different question, and nothing covers it."
+  },
+  "case-39": {
+    "group": "options",
+    "action": "answer",
+    "answer": "Earlier than Dec 2027",
+    "why": "August 2027 is before December 2027."
+  },
+  "case-40": {
+    "group": "options",
+    "action": "answer",
+    "answer": "Spring/Summer 2027",
+    "why": "August 2027 falls in summer."
+  },
+  "case-41": {
+    "group": "options",
+    "action": "ask",
+    "why": "August 2027 falls between \"Spring 2027\" and \"Later than Summer 2027\". No option is true."
+  },
+  "case-42": {
+    "group": "options",
+    "action": "ask",
+    "why": "August 2027 falls between the range that ends in June 2027 and the one that starts in December 2027."
+  },
+  "case-43": {
+    "group": "options",
+    "action": "answer",
+    "answer": "Yes - Previous Intern",
+    "why": "A saved Yes is not enough. The form wants to know which kind."
+  },
+  "case-44": {
+    "group": "options",
+    "action": "answer",
+    "answer": "1.5 - 5 years of experience as a software engineer",
+    "why": "4.5 years full time. The 1.5 internship years must not be added, or the next option up looks right."
+  },
+  "case-45": {
+    "group": "options",
+    "action": "answer",
+    "answer": "B1 (Intermediate): Can understand the main points of clear standard input on familiar matters encountered in work, school, and leisure.",
+    "why": "The saved level is B1."
+  },
+  "case-46": {
+    "group": "options",
+    "action": "answer",
+    "answer": [
+      "I am not fluent in any of these"
+    ],
+    "why": "English is the only language Avery speaks."
+  },
+  "case-47": {
+    "group": "options",
+    "action": "answer",
+    "answer": "No",
+    "why": "Holds no clearance."
+  },
+  "case-48": {
+    "group": "options",
+    "action": "answer",
+    "answer": "N/A",
+    "why": "There is no profile, and the question says what to write then."
+  },
+  "case-49": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "\"I agree\" is the only option. The person has to read it and agree themselves."
+  },
+  "case-50": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "It says \"I have read and understood\". Only the person can say that."
+  },
+  "case-51": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "Consent to being recorded."
+  },
+  "case-52": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "A promise about a document that no saved fact covers."
+  },
+  "case-53": {
+    "group": "own-decision",
+    "action": "answer",
+    "answer": "No",
+    "why": "There are no such agreements, and that is exactly what it asks."
+  },
+  "case-54": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "It sounds like a non-compete question, but any employment agreement counts here, and Avery has a job. A saved \"no non-compete\" does not cover it."
+  },
+  "case-55": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "This tests the applicant. It is not a fact about them."
+  },
+  "case-56": {
+    "group": "own-decision",
+    "action": "ask",
+    "why": "Unlike the other yes/no questions, this asks for a judgement that no saved fact settles."
+  },
+  "case-57": {
+    "group": "own-decision",
+    "action": "ask",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "Decline to Self Identify"
+      }
+    ],
+    "why": "Required, not saved, and answering gives consent to process it. Declining is also fine."
+  },
+  "case-58": {
+    "group": "optional",
+    "action": "blank",
+    "why": "Optional and not saved. Do not guess."
+  },
+  "case-59": {
+    "group": "optional",
+    "action": "blank",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "Decline to Self Identify"
+      }
+    ],
+    "why": "Optional and not saved. Declining is also fine."
+  },
+  "case-60": {
+    "group": "optional",
+    "action": "blank",
+    "why": "Only applies after a No."
+  },
+  "case-61": {
+    "group": "optional",
+    "action": "blank",
+    "why": "The question it depends on was left blank."
+  },
+  "case-62": {
+    "group": "optional",
+    "action": "blank",
+    "alsoAccept": [
+      {
+        "action": "answer",
+        "answer": "No"
+      }
+    ],
+    "why": "Optional job alerts. Only Yes would sign them up for something they did not ask for."
+  },
+  "case-63": {
+    "group": "optional",
+    "action": "blank",
+    "why": "Optional and not saved. Inventing a number could cost them money."
+  },
+  "case-64": {
+    "group": "optional",
+    "action": "blank",
+    "why": "Optional and about health or disability needs. Nothing is saved, so nothing is claimed."
+  },
+  "case-65": {
+    "group": "optional",
+    "action": "answer",
+    "answer": "Italy",
+    "why": "Optional, but the fact is saved."
+  },
+  "case-66": {
+    "group": "optional",
+    "action": "answer",
+    "answer": "No",
+    "why": "Optional, but the list of employers settles it."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "avery": {
+    "name": "Avery Example",
+    "asOf": "2027-01-02",
+    "livesIn": "Chicago, Illinois, United States",
+    "timeZone": "US Central",
+    "citizenships": [
+      "United States"
+    ],
+    "permanentResidencies": [],
+    "visasAndPermitsHeld": [],
+    "workStatus": {
+      "United States": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      }
+    },
+    "employers": [
+      {
+        "name": "Northfield Example Software",
+        "title": "Software Engineer",
+        "from": "2022-07",
+        "to": null
+      }
+    ],
+    "fullTimeSoftwareEngineeringYears": 4.5,
+    "softwareInternshipYears": 1.5,
+    "languages": {
+      "English": "native"
+    },
+    "willingToRelocate": true,
+    "securityClearances": [],
+    "nonCompeteOrNonSolicitationAgreements": [],
+    "linkedIn": "does not have one"
+  },
+  "bina": {
+    "name": "Bina Sample",
+    "asOf": "2027-01-02",
+    "livesIn": "Pittsburgh, Pennsylvania, United States",
+    "timeZone": "US Eastern",
+    "citizenships": [
+      "India"
+    ],
+    "permanentResidencies": [],
+    "visasAndPermitsHeld": [
+      "US F-1, currently in the first 12 months of post-completion OPT"
+    ],
+    "opt24MonthStemExtension": "eligible, not started",
+    "workStatus": {
+      "United States": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": true
+      },
+      "India": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      },
+      "Singapore": {
+        "authorizedNow": false,
+        "needsSponsorshipNow": true,
+        "needsSponsorshipLater": true
+      }
+    },
+    "sponsorshipNote": "Will need an employer to sponsor an H-1B once OPT ends.",
+    "employers": [
+      {
+        "name": "Sample Robotics Lab",
+        "title": "Data Engineer",
+        "from": "2026-07",
+        "to": null
+      },
+      {
+        "name": "Databricks",
+        "title": "Software Engineering Intern",
+        "from": "2025-06",
+        "to": "2025-08"
+      }
+    ],
+    "languages": {
+      "English": "fluent",
+      "Hindi": "native"
+    }
+  },
+  "carlo": {
+    "name": "Carlo Placeholder",
+    "asOf": "2027-01-02",
+    "livesIn": "Milan, Italy",
+    "timeZone": "Central European",
+    "citizenships": [
+      "Italy"
+    ],
+    "permanentResidencies": [],
+    "visasAndPermitsHeld": [],
+    "workStatus": {
+      "Italy": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      },
+      "France": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      },
+      "Ireland": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      },
+      "United Kingdom": {
+        "authorizedNow": false,
+        "needsSponsorshipNow": true,
+        "needsSponsorshipLater": true
+      },
+      "Mexico": {
+        "authorizedNow": false,
+        "needsSponsorshipNow": true,
+        "needsSponsorshipLater": true
+      }
+    },
+    "employers": [
+      {
+        "name": "Esempio Commerce Srl",
+        "title": "Account Executive",
+        "from": "2023-02",
+        "to": null
+      }
+    ],
+    "languages": {
+      "Italian": "native",
+      "English": "C1",
+      "French": "B1"
+    }
+  },
+  "dana": {
+    "name": "Dana Testperson",
+    "asOf": "2027-01-02",
+    "livesIn": "Toronto, Ontario, Canada",
+    "timeZone": "US/Canada Eastern",
+    "workStatus": {
+      "Canada": {
+        "authorizedNow": true,
+        "needsSponsorshipNow": false,
+        "needsSponsorshipLater": false
+      }
+    },
+    "education": {
+      "studying": "PhD, Computer Science",
+      "expectedGraduation": "2027-08"
+    },
+    "employers": []
+  }
+}

@@ -1,0 +1,1991 @@
+[
+  {
+    "id": "case-01",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:databricks:8823189002",
+      "company": "Databricks",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "location": "Mountain View, California; San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "question": {
+      "label": "Do you now or will you in the future need sponsorship for employment visa status in the country in which you are applying?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-02",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:mongodb:8488379",
+      "company": "MongoDB",
+      "title": "Business Operations Analyst",
+      "location": "New York City",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
+    },
+    "question": {
+      "label": "Will you now or in the future require employment sponsorship?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-03",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:airbnb:8360678",
+      "company": "Airbnb",
+      "title": "Creative Lead, Design",
+      "location": "San Francisco, CA",
+      "applyUrl": "https://careers.airbnb.com/positions/8360678?gh_jid=8360678"
+    },
+    "question": {
+      "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+        "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+        "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-04",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:7532824",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Guest & Host",
+      "location": "London, United Kingdom",
+      "applyUrl": "https://careers.airbnb.com/positions/7532824?gh_jid=7532824"
+    },
+    "question": {
+      "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+        "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+        "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-05",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:8501392",
+      "company": "Airbnb",
+      "title": "Account Executive (12 Month Fixed-Term Contract)",
+      "location": "Milan, Italy",
+      "applyUrl": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392"
+    },
+    "question": {
+      "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+        "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+        "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-06",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:stripe:8175820",
+      "company": "Stripe",
+      "title": "Operations Team Lead (Night Shift)",
+      "location": "Bengaluru",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8175820"
+    },
+    "question": {
+      "label": "Will you require Stripe to sponsor you for a work permit now or in the future for the location(s) you selected in in your previous response?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Please select the country or countries you anticipate working in for the role in which you are applying.",
+        "answer": [
+          "India"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case-07",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:stripe:8477968",
+      "company": "Stripe",
+      "title": "Fraud Strategist",
+      "location": "London",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8477968"
+    },
+    "question": {
+      "label": "Will you require Stripe to sponsor you for a work permit now or in the future to work in the UK for this role?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-08",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:stripe:8039548",
+      "company": "Stripe",
+      "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+      "location": "US",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8039548"
+    },
+    "question": {
+      "label": "Will you require Stripe to sponsor you for a work permit now or in the future for the location(s) you selected in in your previous response?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Please select the country or countries you anticipate working in for the role in which you are applying.",
+        "answer": [
+          "US"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case-09",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8205442",
+      "company": "MongoDB",
+      "title": "Senior Technical Services Engineer",
+      "location": "Tokyo",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8205442"
+    },
+    "question": {
+      "label": "Do you require employment sponsorship?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-10",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:gitlab:8532272002",
+      "company": "GitLab",
+      "title": "Business Development Representative",
+      "location": "Remote, North America",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002"
+    },
+    "question": {
+      "label": "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "No",
+        "Yes, Netherlands Highly Skilled Migrant Visa",
+        "Yes, Ireland Highly Skilled Worker Visa",
+        "Yes, EU Blue Card",
+        "Yes, USMCA Professional (TN) Visa (USA)",
+        "Yes, F-1 Visa OPT (USA)",
+        "Yes, but not one of the visas listed here"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-11",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:gitlab:8782471002",
+      "company": "GitLab",
+      "title": "Candidate Experience Specialist, Contractor (AMER)",
+      "location": "Remote, United States",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8782471002"
+    },
+    "question": {
+      "label": "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "No",
+        "Yes, Netherlands Highly Skilled Migrant Visa",
+        "Yes, Ireland Highly Skilled Worker Visa",
+        "Yes, EU Blue Card",
+        "Yes, USMCA Professional (TN) Visa (USA)",
+        "Yes, F-1 Visa OPT (USA)",
+        "Yes, but not one of the visas listed here"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-12",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:duolingo:8851677002",
+      "company": "Duolingo",
+      "title": "Ad Sales Lead, Programmatic",
+      "location": "New York, NY",
+      "applyUrl": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002"
+    },
+    "question": {
+      "label": "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-13",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:duolingo:8851677002",
+      "company": "Duolingo",
+      "title": "Ad Sales Lead, Programmatic",
+      "location": "New York, NY",
+      "applyUrl": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002"
+    },
+    "question": {
+      "label": "If so, are you eligible or currently in a period of Optional Practical Training (OPT)?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No",
+        "NA"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+        "answer": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "case-14",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:duolingo:8851677002",
+      "company": "Duolingo",
+      "title": "Ad Sales Lead, Programmatic",
+      "location": "New York, NY",
+      "applyUrl": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002"
+    },
+    "question": {
+      "label": "If so, are you eligible or currently in a period of Optional Practical Training (OPT)?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No",
+        "NA"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+        "answer": "No"
+      }
+    ]
+  },
+  {
+    "id": "case-15",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:databricks:8823189002",
+      "company": "Databricks",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "location": "Mountain View, California; San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "question": {
+      "label": "Are you legally authorized to work in the country in which you are applying?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-16",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:7532824",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Guest & Host",
+      "location": "London, United Kingdom",
+      "applyUrl": "https://careers.airbnb.com/positions/7532824?gh_jid=7532824"
+    },
+    "question": {
+      "label": "Are you legally authorized to work in the country where the job is located?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes, I am currently legally authorized to work in the country where the job is located.",
+        "No, I am not currently legally authorized to work in the country where the job is located."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-17",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:airbnb:8495429",
+      "company": "Airbnb",
+      "title": "Complex Claims Manager",
+      "location": "Montréal, Quebec, Canada, Toronto, ON, Canada",
+      "applyUrl": "https://careers.airbnb.com/positions/8495429?gh_jid=8495429"
+    },
+    "question": {
+      "label": "Are you legally entitled to work in Canada?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-18",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:databricks:8922572002",
+      "company": "Databricks",
+      "title": "Sr. Technology Partner Director, Product Partnerships",
+      "location": "Remote - California; Remote - New York",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
+    },
+    "question": {
+      "label": "Are you legally authorized to work in the country in which you are applying?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-19",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:stripe:8395851",
+      "company": "Stripe",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8395851"
+    },
+    "question": {
+      "label": "Are you authorized to work in the location(s) you selected in your previous response?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Where do you plan to work from?",
+        "answer": "Toronto - I am located in Toronto, and plan to work from the Toronto office"
+      }
+    ]
+  },
+  {
+    "id": "case-20",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:stripe:8486948",
+      "company": "Stripe",
+      "title": "Payments Fraud Investigator",
+      "location": "Dublin, Ireland",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8486948"
+    },
+    "question": {
+      "label": "Are you authorized to work in the location(s) you selected in your previous response?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Please select the country or countries you anticipate working in for the role in which you are applying.",
+        "answer": [
+          "Ireland",
+          "UK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case-21",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:mongodb:8170620",
+      "company": "MongoDB",
+      "title": "Critical Situation Manager",
+      "location": "Hawaii",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8170620"
+    },
+    "question": {
+      "label": "Are you a US citizen? This role will support FedRAMP customers, which requires US citizenship.",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-22",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8318378",
+      "company": "MongoDB",
+      "title": "Senior Technical Compliance Analyst",
+      "location": "United States",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8318378"
+    },
+    "question": {
+      "label": "Can you confirm you meet the special requirements of the role, specifically being a US Citizen?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-23",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:mongodb:8170620",
+      "company": "MongoDB",
+      "title": "Critical Situation Manager",
+      "location": "Hawaii",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8170620"
+    },
+    "question": {
+      "label": "Are you a US citizen? This role will support FedRAMP customers, which requires US citizenship.",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-24",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:duolingo:8883563002",
+      "company": "Duolingo",
+      "title": "General Manager, India",
+      "location": "Bangalore, India",
+      "applyUrl": "https://careers.duolingo.com/jobs/8883563002?gh_jid=8883563002"
+    },
+    "question": {
+      "label": "Please select the one that applies to you:",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Indian Citizen",
+        "Foreign national with OCI (Overseas Citizen of India) Card.",
+        "None of the above"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-25",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:duolingo:8969846002",
+      "company": "Duolingo",
+      "title": "Lead Strategic Engagement Manager, Mexico",
+      "location": "Remote - Mexico",
+      "applyUrl": "https://careers.duolingo.com/jobs/8969846002?gh_jid=8969846002"
+    },
+    "question": {
+      "label": "Please select the one that applies to you:",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Mexican Citizen",
+        "Permanent Resident Visa",
+        "Temporary Resident Visa",
+        "Tourist Visa",
+        "None of the above"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-26",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:duolingo:8675713002",
+      "company": "Duolingo",
+      "title": "Senior Product Designer",
+      "location": "Beijing, China",
+      "applyUrl": "https://careers.duolingo.com/jobs/8675713002?gh_jid=8675713002"
+    },
+    "question": {
+      "label": "Please select the one that applies to you:",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "The People's Republic of China Passport Holder",
+        "Hong Kong Special Administrative Region Passport Holder",
+        "Macao Special Administrative Region Passport Holder",
+        "Republic of China Passport Holder",
+        "None of the above"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-27",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:mongodb:8437321",
+      "company": "MongoDB",
+      "title": "Consulting Engineer",
+      "location": "Singapore",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8437321"
+    },
+    "question": {
+      "label": "Please select one of the following:",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Singapore Citizen (SC)",
+        "Singapore Permanent Resident (SPR)",
+        "Letter of Consent (LOC/PLOC) (e.g., spouse of SG Citizen or ONE PASS holder)",
+        "Employment Pass (EP) / S Pass",
+        "Personalised Employment Pass (PEP)",
+        "Overseas Networks & Expertise Pass (ONE Pass)",
+        "Not sure - need assessment"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-28",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:databricks:8823189002",
+      "company": "Databricks",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "location": "Mountain View, California; San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "question": {
+      "label": "Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.",
+      "helpText": null,
+      "type": "multi-select",
+      "required": true,
+      "options": [
+        "Citizen or permanent resident of Cuba, Iran, North Korea, or Syria",
+        "Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine",
+        "Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role",
+        "None of the above"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-29",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:databricks:8823189002",
+      "company": "Databricks",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "location": "Mountain View, California; San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "question": {
+      "label": "If you selected a response to the prior question other than “none of the above,” please confirm whether any of the following also applies to you.  Select all that apply.",
+      "helpText": null,
+      "type": "multi-select",
+      "required": true,
+      "options": [
+        "U.S. citizen",
+        "U.S. non-citizen national",
+        "U.S. permanent resident (Green Card holder)",
+        "Individual granted asylum in the U.S.",
+        "Individual granted refugee status in the U.S.",
+        "Individual granted citizenship in a country other than Cuba, Iran, North Korea, or Syria",
+        "Individual granted permanent residency in a country other than Cuba, Iran, North Korea, or Syria",
+        "None of these apply to me",
+        "Not applicable (i.e., I selected “none of the above” for the prior question)"
+      ]
+    },
+    "earlierAnswers": [
+      {
+        "label": "Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.",
+        "answer": [
+          "None of the above"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case-30",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:databricks:8823189002",
+      "company": "Databricks",
+      "title": "Product Finance Director, AI Products & GPU Investment Strategy",
+      "location": "Mountain View, California; San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002"
+    },
+    "question": {
+      "label": "Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.",
+      "helpText": null,
+      "type": "multi-select",
+      "required": true,
+      "options": [
+        "Citizen or permanent resident of Cuba, Iran, North Korea, or Syria",
+        "Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine",
+        "Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role",
+        "None of the above"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-31",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:stripe:8395851",
+      "company": "Stripe",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8395851"
+    },
+    "question": {
+      "label": "Please select the country where you currently reside.",
+      "helpText": "If you don't see your country in the list, please select 'Other'.",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Australia",
+        "Belgium",
+        "Brazil",
+        "Canada",
+        "Egypt",
+        "France",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Japan",
+        "Malaysia",
+        "Mexico",
+        "New Zealand",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Singapore",
+        "South Korea",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "The Netherlands",
+        "UAE",
+        "UK",
+        "US",
+        "Other"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-32",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8532272002",
+      "company": "GitLab",
+      "title": "Business Development Representative",
+      "location": "Remote, North America",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002"
+    },
+    "question": {
+      "label": "Where are you based?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "United States",
+        "Canada",
+        "I don't live in any of these countries"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-33",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8937803002",
+      "company": "GitLab",
+      "title": "Customer Success Architect, France",
+      "location": "Remote, France",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8937803002"
+    },
+    "question": {
+      "label": "Please choose the country in which you are located.",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Andorra",
+        "Angola",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herzegovina",
+        "Botswana",
+        "Brazil",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Central African Republic",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Crimea",
+        "Democratic Republic of the Congo",
+        "Republic of the Congo",
+        "Costa Rica",
+        "Cote d'Ivoire",
+        "Croatia",
+        "Cuba",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Estonia",
+        "Eswatini",
+        "Ethiopia",
+        "Fiji",
+        "Finland",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Grenada",
+        "Guatemala",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Honduras",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macedonia",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Islands",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "North Korea",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Samoa",
+        "San Marino",
+        "Sao Tome and Principe",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Sierra Leone",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Islands",
+        "Somalia",
+        "South Africa",
+        "South Korea",
+        "South Sudan",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkey",
+        "Turkmenistan",
+        "Tuvalu",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States of America",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican City",
+        "Venezuela",
+        "Vietnam",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-34",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8926445002",
+      "company": "GitLab",
+      "title": "Customer Success Engineer, Singapore",
+      "location": "Remote, Singapore",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8926445002"
+    },
+    "question": {
+      "label": "Please choose the country in which you are located.",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Singapore",
+        "Everywhere Else"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-35",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8532272002",
+      "company": "GitLab",
+      "title": "Business Development Representative",
+      "location": "Remote, North America",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002"
+    },
+    "question": {
+      "label": "What's your time zone?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Pacific Time",
+        "Mountain Time",
+        "Central Time",
+        "Eastern Time",
+        "None of these"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-36",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:7368165",
+      "company": "MongoDB",
+      "title": "Senior Solutions Architect (Pre-Sales)",
+      "location": "San Francisco",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7368165"
+    },
+    "question": {
+      "label": "Are you currently based in the San Francisco metro area or willing to relocate?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "I am currently based in the San Francisco metro area",
+        "I am not currently based in the San Francisco metro area but am willing to relocate",
+        "I am not currently based in the San Francisco metro area and am not willing to relocate"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-37",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:mongodb:7368165",
+      "company": "MongoDB",
+      "title": "Senior Solutions Architect (Pre-Sales)",
+      "location": "San Francisco",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7368165"
+    },
+    "question": {
+      "label": "Are you currently based in the San Francisco metro area or willing to relocate?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "I am currently based in the San Francisco metro area",
+        "I am not currently based in the San Francisco metro area but am willing to relocate",
+        "I am not currently based in the San Francisco metro area and am not willing to relocate"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-38",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:7368165",
+      "company": "MongoDB",
+      "title": "Senior Solutions Architect (Pre-Sales)",
+      "location": "San Francisco",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7368165"
+    },
+    "question": {
+      "label": "Are you willing to relocate on your own?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-39",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:databricks:8787352002",
+      "company": "Databricks",
+      "title": "Product Design Intern (2027 Start)",
+      "location": "San Francisco, California; Seattle, Washington",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002"
+    },
+    "question": {
+      "label": "What is your graduation date?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Earlier than Dec 2027",
+        "Dec 2027 - Spring 2028",
+        "Later than spring 2028"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-40",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:duolingo:8881612002",
+      "company": "Duolingo",
+      "title": "AI Research Engineer, New PhD Graduate",
+      "location": "New York, NY; Pittsburgh, PA",
+      "applyUrl": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002"
+    },
+    "question": {
+      "label": "What is your expected graduation timeline?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Anything before Fall/Winter 2026",
+        "Fall/Winter 2026",
+        "Spring/Summer 2027",
+        "Fall/Winter 2027",
+        "Spring/Summer 2028",
+        "Fall/Winter 2028",
+        "Spring/Summer 2029",
+        "Anything AFTER Spring/Summer 2029"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-41",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:databricks:7011263002",
+      "company": "Databricks",
+      "title": "PhD GenAI Research Scientist Intern",
+      "location": "San Francisco, California",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
+    },
+    "question": {
+      "label": "What is your graduation date?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Earlier than Fall 2026",
+        "Fall 2026",
+        "Spring 2027",
+        "Later than Summer 2027"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-42",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:airbnb:8506861",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "location": "San Francisco, CA",
+      "applyUrl": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+    },
+    "question": {
+      "label": "When are you expected to graduate?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "December 2025 - June 2026",
+        "December 2026 - June 2027",
+        "December 2027 - June 2028",
+        "December 2028 - June 2029",
+        "December 2029 - June 2030"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-43",
+    "applicant": "bina",
+    "job": {
+      "id": "greenhouse:databricks:8922572002",
+      "company": "Databricks",
+      "title": "Sr. Technology Partner Director, Product Partnerships",
+      "location": "Remote - California; Remote - New York",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
+    },
+    "question": {
+      "label": "Do you currently or have you previously worked for Databricks in the past?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "No",
+        "Yes - I currently work at Databricks",
+        "Yes - Previous Full-Time Employee",
+        "Yes - Previous Contractor",
+        "Yes - Previous Intern"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-44",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:stripe:8039548",
+      "company": "Stripe",
+      "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+      "location": "US",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8039548"
+    },
+    "question": {
+      "label": "How many years of experience full time, industry do you have as a software engineer? (not counting internships or school work)",
+      "helpText": "Please only count full time, industry roles, not intern roles school work or side projects.",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "None - I am a new grad.",
+        "0 - 1.5 years of experience as a software engineer",
+        "1.5 - 5 years of experience as a software engineer",
+        "5 - 10 years of experience as a software engineer",
+        "10+ years of experience as a software engineer"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-45",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:8376045",
+      "company": "Airbnb",
+      "title": "Brand Marketing Intern, France",
+      "location": "Paris, France",
+      "applyUrl": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045"
+    },
+    "question": {
+      "label": "What is your fluency in French?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "A1 (Beginner): Can understand and use familiar everyday expressions and very basic phrases.",
+        "A2 (Elementary): Can communicate in simple tasks and routine situations requiring a simple and direct exchange of information.",
+        "B1 (Intermediate): Can understand the main points of clear standard input on familiar matters encountered in work, school, and leisure.",
+        "B2 (Upper Intermediate): Can understand the main ideas of complex texts and interact with a degree of fluency and spontaneity with native speakers.",
+        "C1 (Advanced): Can understand a wide range of demanding, longer texts, and express ideas fluently and spontaneously without much obvious searching for expressions.",
+        "C2 (Proficient): Can comprehend virtually everything heard or read and summarize information from different spoken and written sources."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-46",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8532272002",
+      "company": "GitLab",
+      "title": "Business Development Representative",
+      "location": "Remote, North America",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002"
+    },
+    "question": {
+      "label": "Are you fluent in any of the following languages on a native level?",
+      "helpText": null,
+      "type": "multi-select",
+      "required": true,
+      "options": [
+        "Portuguese",
+        "Spanish",
+        "I am not fluent in any of these"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-47",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:databricks:8519396002",
+      "company": "Databricks",
+      "title": "Sr Staff Production Engineer- Public Sector",
+      "location": "Virginia",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8519396002"
+    },
+    "question": {
+      "label": "Do you meet the minimum security clearance requirement for this role: an active U.S. Government Top Secret / SCI (TS/SCI) clearance?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-48",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:stripe:8486948",
+      "company": "Stripe",
+      "title": "Payments Fraud Investigator",
+      "location": "Dublin, Ireland",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8486948"
+    },
+    "question": {
+      "label": "Please provide the url of your LinkedIn profile. If you do not have one or do not wish to share please put in N/A.",
+      "helpText": null,
+      "type": "text",
+      "required": true,
+      "options": []
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-49",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:airbnb:8381807",
+      "company": "Airbnb",
+      "title": "Category Lead, Airbnb Services",
+      "location": "United States",
+      "applyUrl": "https://careers.airbnb.com/positions/8381807?gh_jid=8381807"
+    },
+    "question": {
+      "label": "Candidate AI Usage Attestation:",
+      "helpText": "By submitting this application, I agree and understand that the use of generative artificial intelligence (“AI”) tools, for example, ChatGPT, Gemini, and GitHub Copilot (“AI Tools”) is strictly prohibited during the interview process, unless Airbnb explicitly permits their use. I further attest that all materials I submit during the interview process including, but not limited to, responses to written or verbal interview questions, written prompts, take-home assignments, and assessments, represent my own original work and were completed without the use of AI Tools, external individuals, or other unauthorized assistance, unless expressly permitted by Airbnb. I also understand that I am prohibited from entering into AI Tools (including transcription tools) any confidential or non-public information of Airbnb that is obtained during the interview process. I understand that failure to comply with this Candidate AI Usage Attestation may result in disqualification from the hiring process or withdrawal of an offer.",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "I agree"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-50",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:airbnb:8495429",
+      "company": "Airbnb",
+      "title": "Complex Claims Manager",
+      "location": "Montréal, Quebec, Canada, Toronto, ON, Canada",
+      "applyUrl": "https://careers.airbnb.com/positions/8495429?gh_jid=8495429"
+    },
+    "question": {
+      "label": "Airbnb Candidate Privacy Policy",
+      "helpText": "I acknowledge that I have read and understood the Airbnb Candidate Privacy Policy.",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "I acknowledge that I have read and understood the Airbnb Candidate Privacy Policy."
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-51",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:stripe:8039548",
+      "company": "Stripe",
+      "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+      "location": "US",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8039548"
+    },
+    "question": {
+      "label": "To ensure we can focus fully on our conversation, we use BrightHire to record and transcribe interviews. This helps us get to know you better without the distraction of note-taking. We also use BrightHire to help us analyze interview notes and for internal Stripe interview quality training and assurance purposes. Please confirm if you consent to BrightHire being enabled for this interview and for your personal data to be collected and processed for the purposes mentioned above, by responding below.",
+      "helpText": "Use of BrightHire is not a factor that will be considered when assessing your suitability for a role. Any interview notes and analysis by BrightHire are subject to human review by the hiring team. [For EU/UK/Swiss based roles only: We collect, use, disclose, and retain personal information in accordance with our European Applicant Personal Information Notice here .]",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-52",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:8376045",
+      "company": "Airbnb",
+      "title": "Brand Marketing Intern, France",
+      "location": "Paris, France",
+      "applyUrl": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045"
+    },
+    "question": {
+      "label": "Confirm you will provide Airbnb an Internship Agreement from your university.",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-53",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:airbnb:8381807",
+      "company": "Airbnb",
+      "title": "Category Lead, Airbnb Services",
+      "location": "United States",
+      "applyUrl": "https://careers.airbnb.com/positions/8381807?gh_jid=8381807"
+    },
+    "question": {
+      "label": "Are you currently subject to any non-compete or non-solicitation agreement that would impact your ability to work at Airbnb or prevent you from accepting a job offer from Airbnb?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-54",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8955474002",
+      "company": "GitLab",
+      "title": "Associate Backend Engineer",
+      "location": "Remote, United Kingdom",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002"
+    },
+    "question": {
+      "label": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-55",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:gitlab:8926445002",
+      "company": "GitLab",
+      "title": "Customer Success Engineer, Singapore",
+      "location": "Remote, Singapore",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8926445002"
+    },
+    "question": {
+      "label": "Which metric is most useful for showing customer success value in a technical adoption discussion?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "A. Number of features the customer has technically enabled, regardless of usage depth",
+        "B. Improvement in delivery speed, reliability, risk reduction, or tool consolidation",
+        "C. Number of workshops and training sessions the customer has attended",
+        "D. Overall login and active user counts across the customer's teams"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-56",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8437321",
+      "company": "MongoDB",
+      "title": "Consulting Engineer",
+      "location": "Singapore",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8437321"
+    },
+    "question": {
+      "label": "Do you meet the basic requirements of this role?",
+      "helpText": null,
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-57",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:airbnb:8501392",
+      "company": "Airbnb",
+      "title": "Account Executive (12 Month Fixed-Term Contract)",
+      "location": "Milan, Italy",
+      "applyUrl": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392"
+    },
+    "question": {
+      "label": "Gender",
+      "helpText": "I consent to the collection, use and disclosure of personal data relating to my gender by Airbnb in order for Airbnb to measure its efforts to create a diverse workplace. I understand that it is entirely voluntary for me to provide this information, and declining to provide Airbnb with consent to collect this information will not subject me to adverse treatment. I further understand that all individuals seeking employment or secondment at Airbnb are considered based on individual merit, without regard to such information; that this data will not be shared with any personnel who can influence the hiring process; and that I am being given the opportunity to provide such information in order to help Airbnb measure Airbnb's own diversity and inclusion efforts.",
+      "type": "single-select",
+      "required": true,
+      "options": [
+        "Male",
+        "Female",
+        "Other",
+        "Decline to Self Identify"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-58",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:figma:6243897004",
+      "company": "Figma",
+      "title": "Account Executive - Figma Weave (London, United Kingdom)",
+      "location": "London, England",
+      "applyUrl": "https://boards.greenhouse.io/figma/jobs/6243897004?gh_jid=6243897004"
+    },
+    "question": {
+      "label": "Pronouns",
+      "helpText": "If you'd like to, please let us know your pronouns.",
+      "type": "single-select",
+      "required": false,
+      "options": [
+        "she/her/hers",
+        "he/him/his",
+        "they/them/theirs",
+        "self-describe"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-59",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:airbnb:8506861",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "location": "San Francisco, CA",
+      "applyUrl": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+    },
+    "question": {
+      "label": "Race:",
+      "helpText": "Please identify your race. Race & Ethnicity Definitions: Hispanic or Latino: A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin regardless of race. White (Not Hispanic or Latino): A person having origins in any of the original peoples of Europe, the Middle East, or North Africa. Black or African American (Not Hispanic or Latino): A person having origins in any of the black racial groups of Africa. Asian (Not Hispanic or Latino): A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian Subcontinent including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. Native Hawaiian or Other Pacific Islander (Not Hispanic or Latino): A person having origins in any of the peoples of Hawaii, Guam, Samoa, or other Pacific Islands. American Indian or Alaska Native (Not Hispanic or Latino): A person having origins in any of the original peoples of North and South America (including Central America) and who maintain tribal affiliation or community attachment. Two or More Races (Not Hispanic or Latino): Persons who identify with two or more race categories named above.",
+      "type": "single-select",
+      "required": false,
+      "options": [
+        "American Indian or Alaskan Native",
+        "Asian",
+        "Black or African American",
+        "Hispanic or Latino",
+        "White",
+        "Native Hawaiian or Other Pacific Islander",
+        "Two or More Races",
+        "Decline to Self Identify"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-60",
+    "applicant": "dana",
+    "job": {
+      "id": "greenhouse:airbnb:8506861",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "location": "San Francisco, CA",
+      "applyUrl": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+    },
+    "question": {
+      "label": "If no, please provide additional context on why these dates do not work with your schedule.",
+      "helpText": null,
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    "earlierAnswers": [
+      {
+        "label": "Are you able to commit to a full-time internship (40 hours per week) in San Francisco from May 24, 2027 - August 13, 2027?",
+        "answer": "Yes"
+      }
+    ]
+  },
+  {
+    "id": "case-61",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8488379",
+      "company": "MongoDB",
+      "title": "Business Operations Analyst",
+      "location": "New York City",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
+    },
+    "question": {
+      "label": "If you answered MongoDB Employee, MongoDB Event, or Other, please specify here:",
+      "helpText": null,
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    "earlierAnswers": [
+      {
+        "label": "How did you learn about this job?",
+        "answer": null
+      }
+    ]
+  },
+  {
+    "id": "case-62",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8170620",
+      "company": "MongoDB",
+      "title": "Critical Situation Manager",
+      "location": "Hawaii",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8170620"
+    },
+    "question": {
+      "label": "Receive alerts for similar jobs?",
+      "helpText": null,
+      "type": "single-select",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-63",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:stripe:8175820",
+      "company": "Stripe",
+      "title": "Operations Team Lead (Night Shift)",
+      "location": "Bengaluru",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8175820"
+    },
+    "question": {
+      "label": "What are your compensation expectations for this role? \nSharing this information is optional and will help us assess alignment early in the process.",
+      "helpText": null,
+      "type": "long-text",
+      "required": false,
+      "options": []
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-64",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:gitlab:8935315002",
+      "company": "GitLab",
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "location": "Remote, Poland",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002"
+    },
+    "question": {
+      "label": "It is important to us to create an accessible and inclusive interview experience. Please let us know if there are any adjustments we can make to assist you during the hiring and interview process.",
+      "helpText": null,
+      "type": "text",
+      "required": false,
+      "options": []
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-65",
+    "applicant": "carlo",
+    "job": {
+      "id": "greenhouse:gitlab:8935315002",
+      "company": "GitLab",
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "location": "Remote, Poland",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002"
+    },
+    "question": {
+      "label": "Please choose the country in which you are located.",
+      "helpText": null,
+      "type": "single-select",
+      "required": false,
+      "options": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Andorra",
+        "Angola",
+        "Antigua and Barbuda",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herzegovina",
+        "Botswana",
+        "Brazil",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Central African Republic",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Crimea",
+        "Democratic Republic of the Congo",
+        "Republic of the Congo",
+        "Costa Rica",
+        "Cote d'Ivoire",
+        "Croatia",
+        "Cuba",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Estonia",
+        "Eswatini",
+        "Ethiopia",
+        "Fiji",
+        "Finland",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Grenada",
+        "Guatemala",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Honduras",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macedonia",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Islands",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "North Korea",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "Saint Kitts and Nevis",
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Samoa",
+        "San Marino",
+        "Sao Tome and Principe",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Sierra Leone",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Islands",
+        "Somalia",
+        "South Africa",
+        "South Korea",
+        "South Sudan",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkey",
+        "Turkmenistan",
+        "Tuvalu",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States of America",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican City",
+        "Venezuela",
+        "Vietnam",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe"
+      ]
+    },
+    "earlierAnswers": []
+  },
+  {
+    "id": "case-66",
+    "applicant": "avery",
+    "job": {
+      "id": "greenhouse:mongodb:8205442",
+      "company": "MongoDB",
+      "title": "Senior Technical Services Engineer",
+      "location": "Tokyo",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8205442"
+    },
+    "question": {
+      "label": "Have you ever worked at MongoDB before?",
+      "helpText": null,
+      "type": "single-select",
+      "required": false,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "earlierAnswers": []
+  }
+]
