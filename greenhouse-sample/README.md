@@ -6,7 +6,9 @@ Collected on 30 December 2026, 02:36 to 02:45 UTC, by the Rowline Greenhouse Act
 
 The jobs were hand-picked to show different kinds of forms, so do not use the counts as statistics.
 
-Left out to keep the sample small: the job description, company-specific custom fields and the text around pay ranges. A normal run returns them. Two internal run fields were also removed. Everything else is exactly what the run returned.
+Left out to keep the sample small: the job description, company-specific custom fields and the text around pay ranges. A normal run returns them. Two internal run fields were also removed. Everything else is what the run returned, apart from the correction below.
+
+**Corrected on 2 January 2027:** five GitLab country lists stopped at 60 options. They now hold all 197 or 198, read from the live forms that day.
 
 All of it comes from public job postings. There is no applicant data.
 
@@ -14,6 +16,8 @@ All of it comes from public job postings. There is no applicant data.
 
 - `greenhouse-jobs-with-application-questions-sample.json`: one object per job, questions nested in `applicationQuestions`. Same field names as a real run.
 - `greenhouse-jobs-with-application-questions-sample.xlsx`: the same data as two tables, one row per job and one row per question.
+
+To test a form-filling tool against these questions, see [`greenhouse-answer-key`](../greenhouse-answer-key).
 
 ## Fields
 
@@ -37,5 +41,7 @@ All of it comes from public job postings. There is no applicant data.
 | Summary | asksLocation | true if the form has the standard "Location (City)" box. That box is not in the question list. |
 | Summary | educationRequirement | Whether the form has the school and degree section. Its boxes are not in the question list. |
 | Summary | hasEeocQuestions, hasDemographicQuestions | true if there is a voluntary self-identification section. Its questions are not in the question list. |
+
+Also not in the question list: the country code next to Phone on the newer Greenhouse forms.
 
 Source: https://apify.com/recognizable_sieve/greenhouse-jobs-scraper
